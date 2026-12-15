@@ -21,16 +21,16 @@ STS-1&#x27;s ascent, Mach 0.6 to 3.2, engines off and running (NASA CP-2283: STS
 
 <details><summary>The points (1 table)</summary>
 <table><caption>power on (forebody + bases): CAon</caption><thead><tr><th>Point</th><th align="right">mach</th><th align="right">Reference</th><th align="right">Upstream</th><th align="right">Ratio</th><th align="right">Recommended</th><th align="right">Ratio</th></tr></thead><tbody>
-<tr><td>M0.60</td><td align="right">0.5799</td><td align="right">0.17</td><td align="right">0.01297</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1239</td><td align="right">🔴&nbsp;&times;0.73</td></tr>
-<tr><td>M0.80</td><td align="right">0.7742</td><td align="right">0.165</td><td align="right">0.01274</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1226</td><td align="right">🔴&nbsp;&times;0.74</td></tr>
-<tr><td>M0.90</td><td align="right">0.8729</td><td align="right">0.21</td><td align="right">0.0587</td><td align="right">🔴&nbsp;&times;0.28</td><td align="right">0.1203</td><td align="right">🔴&nbsp;&times;0.57</td></tr>
-<tr><td>M1.05</td><td align="right">1.016</td><td align="right">0.285</td><td align="right">0.1773</td><td align="right">🔴&nbsp;&times;0.62</td><td align="right">0.4265</td><td align="right">🔴&nbsp;&times;1.50</td></tr>
-<tr><td>M1.25</td><td align="right">1.219</td><td align="right">0.33</td><td align="right">0.1742</td><td align="right">🔴&nbsp;&times;0.53</td><td align="right">0.4102</td><td align="right">🟡&nbsp;&times;1.24</td></tr>
-<tr><td>M1.40</td><td align="right">1.371</td><td align="right">0.347</td><td align="right">0.1693</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.3807</td><td align="right">🟢&nbsp;&times;1.10</td></tr>
-<tr><td>M2.00</td><td align="right">1.993</td><td align="right">0.339</td><td align="right">0.1599</td><td align="right">🔴&nbsp;&times;0.47</td><td align="right">0.2835</td><td align="right">🟡&nbsp;&times;0.84</td></tr>
-<tr><td>M2.40</td><td align="right">2.398</td><td align="right">0.336</td><td align="right">0.1697</td><td align="right">🔴&nbsp;&times;0.51</td><td align="right">0.323</td><td align="right">🟢&nbsp;&times;0.96</td></tr>
-<tr><td>M2.80</td><td align="right">2.8</td><td align="right">0.347</td><td align="right">0.1717</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.3154</td><td align="right">🟢&nbsp;&times;0.91</td></tr>
-<tr><td>M3.20</td><td align="right">3.203</td><td align="right">0.387</td><td align="right">0.1683</td><td align="right">🔴&nbsp;&times;0.43</td><td align="right">0.2881</td><td align="right">🔴&nbsp;&times;0.74</td></tr>
+<tr><td>M0.60</td><td align="right">0.5798</td><td align="right">0.17</td><td align="right">0.01289</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1317</td><td align="right">🟡&nbsp;&times;0.77</td></tr>
+<tr><td>M0.80</td><td align="right">0.774</td><td align="right">0.165</td><td align="right">0.01263</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1303</td><td align="right">🟡&nbsp;&times;0.79</td></tr>
+<tr><td>M0.90</td><td align="right">0.8728</td><td align="right">0.21</td><td align="right">0.05862</td><td align="right">🔴&nbsp;&times;0.28</td><td align="right">0.128</td><td align="right">🔴&nbsp;&times;0.61</td></tr>
+<tr><td>M1.05</td><td align="right">1.016</td><td align="right">0.285</td><td align="right">0.1772</td><td align="right">🔴&nbsp;&times;0.62</td><td align="right">0.4301</td><td align="right">🔴&nbsp;&times;1.51</td></tr>
+<tr><td>M1.25</td><td align="right">1.219</td><td align="right">0.33</td><td align="right">0.1741</td><td align="right">🔴&nbsp;&times;0.53</td><td align="right">0.4124</td><td align="right">🟡&nbsp;&times;1.25</td></tr>
+<tr><td>M1.40</td><td align="right">1.371</td><td align="right">0.347</td><td align="right">0.1691</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.3785</td><td align="right">🟢&nbsp;&times;1.09</td></tr>
+<tr><td>M2.00</td><td align="right">1.993</td><td align="right">0.339</td><td align="right">0.1597</td><td align="right">🔴&nbsp;&times;0.47</td><td align="right">0.284</td><td align="right">🟡&nbsp;&times;0.84</td></tr>
+<tr><td>M2.40</td><td align="right">2.398</td><td align="right">0.336</td><td align="right">0.1695</td><td align="right">🔴&nbsp;&times;0.50</td><td align="right">0.3227</td><td align="right">🟢&nbsp;&times;0.96</td></tr>
+<tr><td>M2.80</td><td align="right">2.8</td><td align="right">0.347</td><td align="right">0.1715</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.3149</td><td align="right">🟢&nbsp;&times;0.91</td></tr>
+<tr><td>M3.20</td><td align="right">3.203</td><td align="right">0.387</td><td align="right">0.1682</td><td align="right">🔴&nbsp;&times;0.43</td><td align="right">0.2876</td><td align="right">🔴&nbsp;&times;0.74</td></tr>
 </tbody></table>
 </details>
 
@@ -42,27 +42,27 @@ STS-1&#x27;s ascent, Mach 0.6 to 3.2, engines off and running (NASA CP-2283: STS
 
 <details><summary>The points (2 tables)</summary>
 <table><caption>power on: CAon</caption><thead><tr><th>Point</th><th align="right">mach</th><th align="right">Reference</th><th align="right">Upstream</th><th align="right">Ratio</th><th align="right">Recommended</th><th align="right">Ratio</th></tr></thead><tbody>
-<tr><td>M0.60</td><td align="right">0.5799</td><td align="right">0.264</td><td align="right">0.01297</td><td align="right">🔴&nbsp;&times;0.05</td><td align="right">0.1239</td><td align="right">🔴&nbsp;&times;0.47</td></tr>
-<tr><td>M0.80</td><td align="right">0.7742</td><td align="right">0.242</td><td align="right">0.01274</td><td align="right">🔴&nbsp;&times;0.05</td><td align="right">0.1226</td><td align="right">🔴&nbsp;&times;0.51</td></tr>
-<tr><td>M0.90</td><td align="right">0.8729</td><td align="right">0.279</td><td align="right">0.0587</td><td align="right">🔴&nbsp;&times;0.21</td><td align="right">0.1203</td><td align="right">🔴&nbsp;&times;0.43</td></tr>
-<tr><td>M1.05</td><td align="right">1.016</td><td align="right">0.362</td><td align="right">0.1773</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.4265</td><td align="right">🟡&nbsp;&times;1.18</td></tr>
-<tr><td>M1.25</td><td align="right">1.219</td><td align="right">0.39</td><td align="right">0.1742</td><td align="right">🔴&nbsp;&times;0.45</td><td align="right">0.4102</td><td align="right">🟢&nbsp;&times;1.05</td></tr>
-<tr><td>M1.40</td><td align="right">1.371</td><td align="right">0.384</td><td align="right">0.1693</td><td align="right">🔴&nbsp;&times;0.44</td><td align="right">0.3807</td><td align="right">🟢&nbsp;&times;0.99</td></tr>
-<tr><td>M2.00</td><td align="right">1.993</td><td align="right">0.324</td><td align="right">0.1599</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.2835</td><td align="right">🟡&nbsp;&times;0.87</td></tr>
-<tr><td>M2.40</td><td align="right">2.398</td><td align="right">0.309</td><td align="right">0.1697</td><td align="right">🔴&nbsp;&times;0.55</td><td align="right">0.323</td><td align="right">🟢&nbsp;&times;1.05</td></tr>
-<tr><td>M2.80</td><td align="right">2.8</td><td align="right">0.307</td><td align="right">0.1717</td><td align="right">🔴&nbsp;&times;0.56</td><td align="right">0.3154</td><td align="right">🟢&nbsp;&times;1.03</td></tr>
-<tr><td>M3.20</td><td align="right">3.203</td><td align="right">0.329</td><td align="right">0.1683</td><td align="right">🔴&nbsp;&times;0.51</td><td align="right">0.2881</td><td align="right">🟡&nbsp;&times;0.88</td></tr>
+<tr><td>M0.60</td><td align="right">0.5798</td><td align="right">0.264</td><td align="right">0.01289</td><td align="right">🔴&nbsp;&times;0.05</td><td align="right">0.1317</td><td align="right">🔴&nbsp;&times;0.50</td></tr>
+<tr><td>M0.80</td><td align="right">0.774</td><td align="right">0.242</td><td align="right">0.01263</td><td align="right">🔴&nbsp;&times;0.05</td><td align="right">0.1303</td><td align="right">🔴&nbsp;&times;0.54</td></tr>
+<tr><td>M0.90</td><td align="right">0.8728</td><td align="right">0.279</td><td align="right">0.05862</td><td align="right">🔴&nbsp;&times;0.21</td><td align="right">0.128</td><td align="right">🔴&nbsp;&times;0.46</td></tr>
+<tr><td>M1.05</td><td align="right">1.016</td><td align="right">0.362</td><td align="right">0.1772</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.4301</td><td align="right">🟡&nbsp;&times;1.19</td></tr>
+<tr><td>M1.25</td><td align="right">1.219</td><td align="right">0.39</td><td align="right">0.1741</td><td align="right">🔴&nbsp;&times;0.45</td><td align="right">0.4124</td><td align="right">🟢&nbsp;&times;1.06</td></tr>
+<tr><td>M1.40</td><td align="right">1.371</td><td align="right">0.384</td><td align="right">0.1691</td><td align="right">🔴&nbsp;&times;0.44</td><td align="right">0.3785</td><td align="right">🟢&nbsp;&times;0.99</td></tr>
+<tr><td>M2.00</td><td align="right">1.993</td><td align="right">0.324</td><td align="right">0.1597</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.284</td><td align="right">🟡&nbsp;&times;0.88</td></tr>
+<tr><td>M2.40</td><td align="right">2.398</td><td align="right">0.309</td><td align="right">0.1695</td><td align="right">🔴&nbsp;&times;0.55</td><td align="right">0.3227</td><td align="right">🟢&nbsp;&times;1.04</td></tr>
+<tr><td>M2.80</td><td align="right">2.8</td><td align="right">0.307</td><td align="right">0.1715</td><td align="right">🔴&nbsp;&times;0.56</td><td align="right">0.3149</td><td align="right">🟢&nbsp;&times;1.03</td></tr>
+<tr><td>M3.20</td><td align="right">3.203</td><td align="right">0.329</td><td align="right">0.1682</td><td align="right">🔴&nbsp;&times;0.51</td><td align="right">0.2876</td><td align="right">🟡&nbsp;&times;0.87</td></tr>
 </tbody></table>
 <table><caption>power off (ref: forebody alone): CAoff</caption><thead><tr><th>Point</th><th align="right">mach</th><th align="right">Reference</th><th align="right">Upstream</th><th align="right">Ratio</th><th align="right">Recommended</th><th align="right">Ratio</th></tr></thead><tbody>
-<tr><td>M0.60</td><td align="right">0.5799</td><td align="right">0.17</td><td align="right">0.013</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1373</td><td align="right">🟡&nbsp;&times;0.81</td></tr>
-<tr><td>M0.80</td><td align="right">0.7742</td><td align="right">0.165</td><td align="right">0.01293</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1224</td><td align="right">🔴&nbsp;&times;0.74</td></tr>
-<tr><td>M0.90</td><td align="right">0.8729</td><td align="right">0.21</td><td align="right">0.09042</td><td align="right">🔴&nbsp;&times;0.43</td><td align="right">0.1166</td><td align="right">🔴&nbsp;&times;0.56</td></tr>
-<tr><td>M1.05</td><td align="right">1.016</td><td align="right">0.285</td><td align="right">0.1773</td><td align="right">🔴&nbsp;&times;0.62</td><td align="right">0.4263</td><td align="right">🔴&nbsp;&times;1.50</td></tr>
-<tr><td>M1.25</td><td align="right">1.219</td><td align="right">0.33</td><td align="right">0.1737</td><td align="right">🔴&nbsp;&times;0.53</td><td align="right">0.404</td><td align="right">🟡&nbsp;&times;1.22</td></tr>
-<tr><td>M1.40</td><td align="right">1.371</td><td align="right">0.347</td><td align="right">0.1684</td><td align="right">🔴&nbsp;&times;0.49</td><td align="right">0.3746</td><td align="right">🟢&nbsp;&times;1.08</td></tr>
-<tr><td>M2.00</td><td align="right">1.993</td><td align="right">0.339</td><td align="right">0.1602</td><td align="right">🔴&nbsp;&times;0.47</td><td align="right">0.2848</td><td align="right">🟡&nbsp;&times;0.84</td></tr>
-<tr><td>M2.40</td><td align="right">2.398</td><td align="right">0.336</td><td align="right">0.1699</td><td align="right">🔴&nbsp;&times;0.51</td><td align="right">0.3233</td><td align="right">🟢&nbsp;&times;0.96</td></tr>
-<tr><td>M2.80</td><td align="right">2.8</td><td align="right">0.347</td><td align="right">0.172</td><td align="right">🔴&nbsp;&times;0.50</td><td align="right">0.3158</td><td align="right">🟢&nbsp;&times;0.91</td></tr>
-<tr><td>M3.20</td><td align="right">3.203</td><td align="right">0.387</td><td align="right">0.1687</td><td align="right">🔴&nbsp;&times;0.44</td><td align="right">0.2886</td><td align="right">🔴&nbsp;&times;0.75</td></tr>
+<tr><td>M0.60</td><td align="right">0.5798</td><td align="right">0.17</td><td align="right">0.01293</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.145</td><td align="right">🟡&nbsp;&times;0.85</td></tr>
+<tr><td>M0.80</td><td align="right">0.774</td><td align="right">0.165</td><td align="right">0.01286</td><td align="right">🔴&nbsp;&times;0.08</td><td align="right">0.1301</td><td align="right">🟡&nbsp;&times;0.79</td></tr>
+<tr><td>M0.90</td><td align="right">0.8728</td><td align="right">0.21</td><td align="right">0.09036</td><td align="right">🔴&nbsp;&times;0.43</td><td align="right">0.1236</td><td align="right">🔴&nbsp;&times;0.59</td></tr>
+<tr><td>M1.05</td><td align="right">1.016</td><td align="right">0.285</td><td align="right">0.1773</td><td align="right">🔴&nbsp;&times;0.62</td><td align="right">0.4297</td><td align="right">🔴&nbsp;&times;1.51</td></tr>
+<tr><td>M1.25</td><td align="right">1.219</td><td align="right">0.33</td><td align="right">0.1736</td><td align="right">🔴&nbsp;&times;0.53</td><td align="right">0.4061</td><td align="right">🟡&nbsp;&times;1.23</td></tr>
+<tr><td>M1.40</td><td align="right">1.371</td><td align="right">0.347</td><td align="right">0.1682</td><td align="right">🔴&nbsp;&times;0.48</td><td align="right">0.3728</td><td align="right">🟢&nbsp;&times;1.07</td></tr>
+<tr><td>M2.00</td><td align="right">1.993</td><td align="right">0.339</td><td align="right">0.16</td><td align="right">🔴&nbsp;&times;0.47</td><td align="right">0.2853</td><td align="right">🟡&nbsp;&times;0.84</td></tr>
+<tr><td>M2.40</td><td align="right">2.398</td><td align="right">0.336</td><td align="right">0.1698</td><td align="right">🔴&nbsp;&times;0.51</td><td align="right">0.323</td><td align="right">🟢&nbsp;&times;0.96</td></tr>
+<tr><td>M2.80</td><td align="right">2.8</td><td align="right">0.347</td><td align="right">0.1718</td><td align="right">🔴&nbsp;&times;0.50</td><td align="right">0.3152</td><td align="right">🟢&nbsp;&times;0.91</td></tr>
+<tr><td>M3.20</td><td align="right">3.203</td><td align="right">0.387</td><td align="right">0.1685</td><td align="right">🔴&nbsp;&times;0.44</td><td align="right">0.2881</td><td align="right">🔴&nbsp;&times;0.74</td></tr>
 </tbody></table>
 </details>

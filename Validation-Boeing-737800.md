@@ -21,21 +21,21 @@ Cruise L/D against Mach at FL350 against Poll and Schumann&#x27;s 737-800 model,
 
 <details><summary>The points (2 tables)</summary>
 <table><caption>CL 0.50, FL350: LD</caption><thead><tr><th>Point</th><th align="right">mach</th><th align="right">Reference</th><th align="right">Upstream</th><th align="right">Ratio</th><th align="right">Recommended</th><th align="right">Ratio</th></tr></thead><tbody>
-<tr><td>M0.5</td><td align="right">0.5</td><td align="right">&ndash;</td><td align="right">24.35</td><td align="right">&ndash;</td><td align="right">17.19</td><td align="right">&ndash;</td></tr>
-<tr><td>M0.6</td><td align="right">0.6</td><td align="right">17.19</td><td align="right">24.58</td><td align="right">🔴&nbsp;&times;1.43</td><td align="right">17.62</td><td align="right">🟢&nbsp;&times;1.02</td></tr>
-<tr><td>M0.7</td><td align="right">0.7</td><td align="right">17.38</td><td align="right">24.74</td><td align="right">🔴&nbsp;&times;1.42</td><td align="right">18.03</td><td align="right">🟢&nbsp;&times;1.04</td></tr>
-<tr><td>M0.74</td><td align="right">0.74</td><td align="right">17.23</td><td align="right">24.79</td><td align="right">🔴&nbsp;&times;1.44</td><td align="right">18.19</td><td align="right">🟢&nbsp;&times;1.06</td></tr>
-<tr><td>M0.76</td><td align="right">0.76</td><td align="right">17.08</td><td align="right">24.79</td><td align="right">🔴&nbsp;&times;1.45</td><td align="right">18.25</td><td align="right">🟢&nbsp;&times;1.07</td></tr>
-<tr><td>M0.78</td><td align="right">0.78</td><td align="right">16.9</td><td align="right">24.76</td><td align="right">🔴&nbsp;&times;1.47</td><td align="right">18.3</td><td align="right">🟢&nbsp;&times;1.08</td></tr>
-<tr><td>M0.785</td><td align="right">0.785</td><td align="right">16.84</td><td align="right">24.76</td><td align="right">🔴&nbsp;&times;1.47</td><td align="right">18.3</td><td align="right">🟢&nbsp;&times;1.09</td></tr>
-<tr><td>M0.8</td><td align="right">0.8</td><td align="right">16.63</td><td align="right">24.74</td><td align="right">🔴&nbsp;&times;1.49</td><td align="right">18.3</td><td align="right">🟡&nbsp;&times;1.10</td></tr>
-<tr><td>M0.82</td><td align="right">0.82</td><td align="right">&ndash;</td><td align="right">24.7</td><td align="right">&ndash;</td><td align="right">18.18</td><td align="right">&ndash;</td></tr>
-<tr><td>M0.84</td><td align="right">0.84</td><td align="right">&ndash;</td><td align="right">22.91</td><td align="right">&ndash;</td><td align="right">17.79</td><td align="right">&ndash;</td></tr>
-<tr><td>M0.86</td><td align="right">0.86</td><td align="right">&ndash;</td><td align="right">19.53</td><td align="right">&ndash;</td><td align="right">17.06</td><td align="right">&ndash;</td></tr>
-<tr><td>M0.88</td><td align="right">0.88</td><td align="right">&ndash;</td><td align="right">16.12</td><td align="right">&ndash;</td><td align="right">15.94</td><td align="right">&ndash;</td></tr>
-<tr><td>M0.9</td><td align="right">0.9</td><td align="right">&ndash;</td><td align="right">13.33</td><td align="right">&ndash;</td><td align="right">14.44</td><td align="right">&ndash;</td></tr>
+<tr><td>M0.5</td><td align="right">0.5</td><td align="right">&ndash;</td><td align="right">24.35</td><td align="right">&ndash;</td><td align="right">17.15</td><td align="right">&ndash;</td></tr>
+<tr><td>M0.6</td><td align="right">0.6</td><td align="right">17.19</td><td align="right">24.58</td><td align="right">🔴&nbsp;&times;1.43</td><td align="right">17.58</td><td align="right">🟢&nbsp;&times;1.02</td></tr>
+<tr><td>M0.7</td><td align="right">0.7</td><td align="right">17.38</td><td align="right">24.74</td><td align="right">🔴&nbsp;&times;1.42</td><td align="right">17.99</td><td align="right">🟢&nbsp;&times;1.04</td></tr>
+<tr><td>M0.74</td><td align="right">0.74</td><td align="right">17.23</td><td align="right">24.79</td><td align="right">🔴&nbsp;&times;1.44</td><td align="right">18.15</td><td align="right">🟢&nbsp;&times;1.05</td></tr>
+<tr><td>M0.76</td><td align="right">0.76</td><td align="right">17.08</td><td align="right">24.79</td><td align="right">🔴&nbsp;&times;1.45</td><td align="right">18.22</td><td align="right">🟢&nbsp;&times;1.07</td></tr>
+<tr><td>M0.78</td><td align="right">0.78</td><td align="right">16.9</td><td align="right">24.76</td><td align="right">🔴&nbsp;&times;1.47</td><td align="right">18.26</td><td align="right">🟢&nbsp;&times;1.08</td></tr>
+<tr><td>M0.785</td><td align="right">0.785</td><td align="right">16.84</td><td align="right">24.76</td><td align="right">🔴&nbsp;&times;1.47</td><td align="right">18.27</td><td align="right">🟢&nbsp;&times;1.08</td></tr>
+<tr><td>M0.8</td><td align="right">0.8</td><td align="right">16.63</td><td align="right">24.74</td><td align="right">🔴&nbsp;&times;1.49</td><td align="right">18.27</td><td align="right">🟢&nbsp;&times;1.10</td></tr>
+<tr><td>M0.82</td><td align="right">0.82</td><td align="right">&ndash;</td><td align="right">24.7</td><td align="right">&ndash;</td><td align="right">18.13</td><td align="right">&ndash;</td></tr>
+<tr><td>M0.84</td><td align="right">0.84</td><td align="right">&ndash;</td><td align="right">22.91</td><td align="right">&ndash;</td><td align="right">17.74</td><td align="right">&ndash;</td></tr>
+<tr><td>M0.86</td><td align="right">0.86</td><td align="right">&ndash;</td><td align="right">19.53</td><td align="right">&ndash;</td><td align="right">17.01</td><td align="right">&ndash;</td></tr>
+<tr><td>M0.88</td><td align="right">0.88</td><td align="right">&ndash;</td><td align="right">16.12</td><td align="right">&ndash;</td><td align="right">15.88</td><td align="right">&ndash;</td></tr>
+<tr><td>M0.9</td><td align="right">0.9</td><td align="right">&ndash;</td><td align="right">13.33</td><td align="right">&ndash;</td><td align="right">14.38</td><td align="right">&ndash;</td></tr>
 </tbody></table>
 <table><caption>design point, CL 0.581, FL373: LD</caption><thead><tr><th>Point</th><th align="right">mach</th><th align="right">Reference</th><th align="right">Upstream</th><th align="right">Ratio</th><th align="right">Recommended</th><th align="right">Ratio</th></tr></thead><tbody>
-<tr><td>Poll design cruise</td><td align="right">0.758</td><td align="right">17.4</td><td align="right">24.61</td><td align="right">🔴&nbsp;&times;1.41</td><td align="right">18.36</td><td align="right">🟢&nbsp;&times;1.06</td></tr>
+<tr><td>Poll design cruise</td><td align="right">0.758</td><td align="right">17.4</td><td align="right">24.61</td><td align="right">🔴&nbsp;&times;1.41</td><td align="right">18.33</td><td align="right">🟢&nbsp;&times;1.05</td></tr>
 </tbody></table>
 </details>
